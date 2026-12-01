@@ -50,3 +50,23 @@ Los conceptos mencionados anteriormente podemos clasificarlos como activos intan
     -**Data analytics**: Consiste en analizar datos para descubrir patrones, anomalias,tendencias que quizás la organización desconocia.**Ejemplo**:Una empresa tiene una plataforma SaaS y descubre que aquellos usuarios que no utilizan una funcionalidad en concreto durante la primera semana tienden a cancelar la suscripción.
 
 - **Toma de decisiones**: Uno de los conceptos claves a la hora de tomar decisiones y reducir la incertidumbre, es la información y para ello existen diferentes tipos de sistemas de información.
+
+
+- **Utilidad y usabilidad de la información**: Hay dos principios que debe cumplir la información con el objetivo de aportar valor a una organización: ***utilidad y usabilidad***
+  - **Utilidad**: ¿Me sirve para algo la información?
+  - **Usabilidad**: ¿Puedo acceder de manera fácil y cómoda?
+
+- **Factores de creación de valor**: El documento identifica 8 factores que permiten incrementar el valor de la información.
+
+    -**Estructuración**: Organizar la información siguiendo determinados criterios, aqui la idea clave es que organizar la información incrementa su valor , ya que será más facil trabajar con esos datos a la hora de comparar y/o tomar decisiones.
+    -**Exhaustividad y precisión**: La clave aqui es que la información sea completa y correcta segun unos criterios previamente establecidos:
+      -**Exhaustividad**: Que estén todas las operaciones registradas (ejemplo de software de contabilidad)
+      - **Precisión**: Que los importes,fechas y demás datos sean correctos.
+      -**Idea clave**: tomar deciciones con información incompleta o incorrecta puede repercutir de manera negativa e incluso producir pérdidas.
+  -**Integración**: Consiste en reunir distintos tipos de información para facilitar su uso y acceso, **ejemplo**:
+      -Una empresa utiliza, Stripe,AWS, Supabase, en lugar de consultar cada plataforma individualmente , consulta un sistema que tiene todas esas plataformas integradas.
+  - **Inteligibilidad**: Consiste en que la información sea comprensible y legible, para la persona que la recibe.
+  - **Perseverancia selectiva a largo plazo**: Conservar la información necesaria y eliminar de manera adecuada la innecesaria.
+  - **Síntesis**: Reducir la saturación informativa conservando lo relevante.
+  - **Tiempo**: La información puede ser correcta y valiosa , pero si llega demasiado tarde pierde el propósito que tenía, **ejemplo**: Un sistema de monitorización de servidores, recibes una alerta una hora después de que se ha caído un servidor, en este caso la información pierde el valor y el propósito ya que recibirla una hora después ha causado perdidas y usuarios afectados.
+  - **Vínculos**: Conectar información permite ampliar el conocimiento.
